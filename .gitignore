@@ -1,0 +1,19 @@
+# Dependency folders
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+
+# SENSITIVE DATA
+certs/*.crt
+certs/*.key
+certs/*.pem
+certs/*.p12
+.env
